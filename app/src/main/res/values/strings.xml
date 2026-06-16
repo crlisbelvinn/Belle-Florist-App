@@ -1,0 +1,67 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">BelleFlorist</string>
+    <string name="flowers_name">Nama Bunga</string>
+    <string name="description">Deskripsi</string>
+    <string-array name="data_name">
+        <item>Anggrek</item>
+        <item>Anyelir</item>
+        <item>Aster</item>
+        <item>Baby Breath</item>
+        <item>Garbera</item>
+        <item>Kamboja</item>
+        <item>Lavender</item>
+        <item>Lily</item>
+        <item>Mawar</item>
+        <item>Tulip</item>
+    </string-array>
+    <string-array name="data_description">
+        <item>Anggrek atau Orchidaceae merupakan satu suku tumbuhan berbunga dengan anggota jenis terbanyak. Jenis-jenisnya tersebar luas dari daerah tropika basah hingga wilayah sirkumpolar, meskipun sebagian besar anggotanya ditemukan di daerah tropika </item>
+        <item>Bunga Anyelir memiliki nama latin Dianthus caryophyllus ini memiliki arti daya tarik dan cinta.</item>
+        <item>Bunga Aster adalah bunga yang memiliki beragam jenis warna , mulai dari ungu, putih, merah, dan sebagainya. Nama bunga "aster" berasal dari bahasa Yunani "asteri" yang berarti "bintang". Dalam mitologi Yunani , bunga aster ditempatkan di altar para dewa sebagai simbol cinta dan kasih sayang.</item>
+        <item>Baby Breath atau Gypsophila, adalah bunga yang berasal dari Eropa, Asia, dan Afrika Utara. Nama lainnya adalah "Gipso". Dengan bunganya yang kecil dan banyak, serta warnanya yang putih bersih, Baby Breath sering kali diartikan sebagai simbol dari kepolosan, kesucian, dan cinta yang abadi.</item>
+        <item>Bunga Gerbera memiliki arti berbeda-beda tergantung budaya dan warnanya. Namun, seperti keluarga bunga daisy lainnya, gerbera diyakini melambangkan keindahan, ketulusan, dan kemurnian. Selain itu, gerbera daisy juga dikaitkan dengan keceriaan karena segudang warna yang ditawarkannya.</item>
+        <item>Bunga Kamboja atau frangipani mengandung makna filosofis yang dipengaruhi oleh budaya dan kepercayaan di tempat tanaman tersebut tumbuh. Di Indonesia, arti bunga kamboja kerap dikaitkan dengan hal-hal berbau mistis. Kamboja terkenal dengan aroma harum yang khas dan warna cerah yang begitu cantik.</item>
+        <item>Bunga Lavender adalah salah satu bunga yang menyimbolkan keindahan, kesendirian, serta kekaguman. Bunga ini menyimbolkan keindahan karena tampilannya yang elegan dan menarik, dengan warna ungu atau biru yang mencolok dan bentuk bunga yang menawan.</item>
+        <item>Bunga Lily selalu diidentikkan dengan kesucian dan kemurnian layaknya kasih sayang seorang ibu kepada anaknya. Bunga ini juga dianggap sebagai lambang keindahan karena Dewi Hera merupakan salah satu dewi tercantik yang ada dalam mitologi Yunani.</item>
+        <item>Bunga Mawar adalah ekpresi perasaan cinta, kebahagiaan, syukur, atau bahkan kesedihan dapat dilakukan dengan berbagai cara. Setiap bunga memiliki keunikan dan makna tersendiri, tapi bunga mawar adalah satu cara yang paling indah untuk mengungkapkan perasaan.</item>
+        <item>Tulip adalah bunga yang melambangkan keindahan dan kesempurnaan. Bunga ini berasal dari Turki dan memiliki beragam makna, termasuk cinta dan pengampunan. Simbol Bunga Tulip melambangkan keindahan, kemurnian, dan cinta. Warna-warnanya juga memiliki makna khusus; contohnya, merah melambangkan cinta yang kuat, kuning adalah persahabatan, dan putih mewakili kesucian. Maka dari itu dari segi sifat, bunga tulip dapat melambangkan keindahan, kemurnian, cinta, dan kehidupan yang singkat.</item>
+    </string-array>
+    <integer-array name="data_photo">
+        <item>@drawable/anggrek</item>
+        <item>@drawable/anyelir</item>
+        <item>@drawable/aster</item>
+        <item>@drawable/babybreath</item>
+        <item>@drawable/garbera</item>
+        <item>@drawable/kamboja</item>
+        <item>@drawable/lavender</item>
+        <item>@drawable/lily</item>
+        <item>@drawable/mawar</item>
+        <item>@drawable/tulip</item>
+    </integer-array>
+
+    <string-array name="data_latin">
+        <item>Bunga Anggrek nama latin: Orchidaceae</item>
+        <item>Bunga Anyelir nama latin: Dianthus caryophyllus L</item>
+        <item>Bunga Aster nama latin: Aster</item>
+        <item>Bunga Baby Breath nama latin: Gypsophila</item>
+        <item>Bunga Garbera nama latin: Gerbera</item>
+        <item>Bunga Kamboja nama latin: Plumeria</item>
+        <item>Bunga Lavender nama latin: Lavandula</item>
+        <item>Bunga Lily nama latin: Lilium longiflorum Thunb</item>
+        <item>Bunga Mawar nama latin: Rosa</item>
+        <item>Bunga Tulip nama latin: Tulipa</item>
+    </string-array>
+
+    <string-array name="data_add">
+        <item> Anggrek termasuk dalam famili Orchidaceae, dengan ribuan spesies yang tersebar di seluruh dunia. Anggrek ditemukan di hampir semua wilayah di dunia, mulai dari iklim tropis hingga daerah subtropis dan sedang.</item>
+        <item> Bunga Anyelir memiliki warna merah muda, merah, putih, ungu, atau kuning. Anyelir biasanya tumbuh subur di tanah yang subur, gembur, dan berdrainase baik.</item>
+        <item> Bunga Aster biasanya memiliki bunga berbentuk bintang dengan banyak kelopak. Bunga-bunga ini bisa berwarna ungu, merah muda, putih, biru, atau kuning tergantung pada spesiesnya.</item>
+        <item> BUnga Baby Breath, atau Gypsophila paniculata, adalah tanaman berbunga kecil yang berasal dari wilayah Eropa, Asia, dan Afrika Utara. Baby Breath adalah pilihan populer untuk penghiasan bunga karena keindahannya yang sederhana dan kemampuannya untuk menambahkan sentuhan lembut dan romantis pada pengaturan floral.</item>
+        <item> Gerbera, atau dikenal sebagai bunga Gerbera, adalah tanaman berbunga yang berasal dari Afrika Selatan. Ini adalah anggota keluarga Asteraceae dan sering dianggap sebagai salah satu bunga hias yang paling populer di dunia. Bunga Gerbera adalah pilihan populer untuk penghiasan bunga karena keindahan dan daya tarik warnanya yang mencolok. </item>
+        <item> Bunga kamboja, atau Plumeria, adalah tanaman tropis yang terkenal dengan bunga-bunga indahnya dan aroma yang harum. Bunga kamboja adalah pilihan yang populer untuk tanaman hias di daerah tropis dan subtropis karena keindahan bunga dan aroma yang menyegarkan. </item>
+        <item> Bunga Lavender adalah tanaman herba yang terkenal dengan bunga-bunga keunguannya yang indah dan aroma yang menenangkan. Lavender adalah tanaman yang serbaguna dengan keindahan estetika dan manfaat kesehatan yang berlimpah. </item>
+        <item> Bunga lily adalah bunga berumbi yang terkenal dengan kecantikan dan aroma mereka yang khas. Bunga lily adalah pilihan yang indah untuk penghiasan bunga dalam berbagai kesempatan. Dengan kecantikan dan aroma khasnya, lily dapat memberikan sentuhan elegan dan berkelas ke setiap aransemen floral.</item>
+        <item> Bunga Mawar adalah salah satu bunga yang paling ikonik dan paling populer di dunia. Mawar adalah simbol keindahan dan keanggunan yang telah memikat hati orang-orang selama berabad-abad. Dengan keindahan, aromanya yang harum, dan makna simbolisnya yang mendalam.</item>
+        <item >Bunga Tulip adalah bunga berumbi yang indah dan populer yang berasal dari Turki dan Asia Tengah, tetapi sekarang telah tersebar luas di seluruh dunia. Tulip adalah salah satu bunga yang paling indah dan paling dicintai di dunia. Dengan kecantikan dan warna-warninya yang mencolok, tulip dapat memberikan sentuhan keindahan dan keceriaan ke dalam taman, rumah, atau acara khusus apa pun.</item>
+    </string-array>
+</resources>

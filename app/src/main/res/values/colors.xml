@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pink">#FCD5CE</color>
+    <color name="pink_muda">#FBEDEB</color>
+    <color name="hijau">#A9B388</color>
+</resources>
