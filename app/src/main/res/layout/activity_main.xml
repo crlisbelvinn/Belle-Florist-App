@@ -11,9 +11,13 @@
         android:id="@+id/bottom_navigation"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:background="#FFFFFF"
-        app:itemIconTint="#5C4033"
-        app:itemTextColor="#5C4033"
+        android:layout_marginStart="-1dp"
+        android:layout_marginEnd="-1dp"
+        android:layout_marginBottom="-1dp"
+        android:background="@drawable/shape_nav_bg"
+        app:itemIconTint="#5D6A56"
+        app:itemTextColor="#5D6A56"
+        app:labelVisibilityMode="selected"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -35,26 +39,17 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- Title -->
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:fontFamily="@font/poppins"
-                android:paddingBottom="12dp"
-                android:text="Belle Florist"
-                android:textAlignment="center"
-                android:textColor="#333333"
-                android:textSize="16sp"
-                android:textStyle="bold"/>
 
             <!-- Hero Card -->
-            <androidx.cardview.widget.CardView
+            <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="160dp"
-                android:layout_marginBottom="20dp"
-                app:cardBackgroundColor="#FFF0F0"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="#FCEEEF"
                 app:cardCornerRadius="16dp"
-                app:cardElevation="0dp">
+                app:cardElevation="2dp"
+                app:strokeColor="#EEDBE0"
+                app:strokeWidth="1dp">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -62,10 +57,10 @@
                     android:fontFamily="@font/poppins"
                     android:text="Find Your Fav\nFlower"
                     android:textAlignment="center"
-                    android:textColor="#5C4033"
-                    android:textSize="26sp"
+                    android:textColor="#53624D"
+                    android:textSize="32sp"
                     android:textStyle="bold"/>
-            </androidx.cardview.widget.CardView>
+            </com.google.android.material.card.MaterialCardView>
 
             <!-- Categories Label -->
             <TextView
@@ -74,27 +69,27 @@
                 android:fontFamily="@font/poppins"
                 android:paddingBottom="12dp"
                 android:text="Categories"
-                android:textColor="#333333"
-                android:textSize="16sp"
+                android:textColor="#5D6A56"
+                android:textSize="18sp"
                 android:textStyle="bold"/>
 
             <!-- Category Buttons -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="20dp"
+                android:layout_marginBottom="24dp"
                 android:orientation="horizontal">
 
                 <androidx.cardview.widget.CardView
                     android:id="@+id/cat_all"
                     android:layout_width="0dp"
-                    android:layout_height="70dp"
-                    android:layout_marginEnd="8dp"
+                    android:layout_height="90dp"
+                    android:layout_marginEnd="16dp"
                     android:layout_weight="1"
                     android:clickable="true"
                     android:focusable="true"
                     android:foreground="?attr/selectableItemBackground"
-                    app:cardBackgroundColor="#7B8C5A"
+                    app:cardBackgroundColor="#FADAD4"
                     app:cardCornerRadius="12dp"
                     app:cardElevation="0dp">
                     <LinearLayout
@@ -103,30 +98,22 @@
                         android:gravity="center"
                         android:orientation="vertical">
                         <ImageView
-                            android:layout_width="28dp"
-                            android:layout_height="28dp"
-                            android:src="@android:drawable/ic_menu_gallery"
-                            app:tint="#FFFFFF"/>
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="@font/poppins"
-                            android:text="All"
-                            android:textColor="#FFFFFF"
-                            android:textSize="11sp"/>
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:src="@drawable/ic_pot"/>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
                 <androidx.cardview.widget.CardView
                     android:id="@+id/cat_flowers"
                     android:layout_width="0dp"
-                    android:layout_height="70dp"
-                    android:layout_marginEnd="8dp"
+                    android:layout_height="90dp"
+                    android:layout_marginEnd="16dp"
                     android:layout_weight="1"
                     android:clickable="true"
                     android:focusable="true"
                     android:foreground="?attr/selectableItemBackground"
-                    app:cardBackgroundColor="#FFCDD2"
+                    app:cardBackgroundColor="#A8B490"
                     app:cardCornerRadius="12dp"
                     app:cardElevation="0dp">
                     <LinearLayout
@@ -135,28 +122,21 @@
                         android:gravity="center"
                         android:orientation="vertical">
                         <ImageView
-                            android:layout_width="28dp"
-                            android:layout_height="28dp"
-                            android:src="@android:drawable/ic_menu_compass"/>
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="@font/poppins"
-                            android:text="Flowers"
-                            android:textColor="#5C4033"
-                            android:textSize="11sp"/>
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:src="@drawable/ic_flower_tulip"/>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
                 <androidx.cardview.widget.CardView
                     android:id="@+id/cat_gift"
                     android:layout_width="0dp"
-                    android:layout_height="70dp"
+                    android:layout_height="90dp"
                     android:layout_weight="1"
                     android:clickable="true"
                     android:focusable="true"
                     android:foreground="?attr/selectableItemBackground"
-                    app:cardBackgroundColor="#FFCDD2"
+                    app:cardBackgroundColor="#FADAD4"
                     app:cardCornerRadius="12dp"
                     app:cardElevation="0dp">
                     <LinearLayout
@@ -165,16 +145,9 @@
                         android:gravity="center"
                         android:orientation="vertical">
                         <ImageView
-                            android:layout_width="28dp"
-                            android:layout_height="28dp"
-                            android:src="@android:drawable/ic_menu_send"/>
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:fontFamily="@font/poppins"
-                            android:text="Gift"
-                            android:textColor="#5C4033"
-                            android:textSize="11sp"/>
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:src="@drawable/ic_giftbox"/>
                     </LinearLayout>
                 </androidx.cardview.widget.CardView>
 
@@ -187,8 +160,8 @@
                 android:fontFamily="@font/poppins"
                 android:paddingBottom="12dp"
                 android:text="Most Popular"
-                android:textColor="#333333"
-                android:textSize="16sp"
+                android:textColor="#5D6A56"
+                android:textSize="18sp"
                 android:textStyle="bold"/>
 
             <!-- RecyclerView -->

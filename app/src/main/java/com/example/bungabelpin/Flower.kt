@@ -9,5 +9,6 @@ data class Flower(
     val description: String,
     val photo: Int,
     val latin: String,
-    val add: String
+    val add: String,
+    val category: String = "flower"
 ) : Parcelable

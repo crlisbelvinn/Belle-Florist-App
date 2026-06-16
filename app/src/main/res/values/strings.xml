@@ -13,6 +13,9 @@
         <item>Lily</item>
         <item>Mawar</item>
         <item>Tulip</item>
+        <item>Buket Mawar</item>
+        <item>Buket Lily</item>
+        <item>Buket Tulip</item>
     </string-array>
     <string-array name="data_description">
         <item>Anggrek atau Orchidaceae merupakan satu suku tumbuhan berbunga dengan anggota jenis terbanyak. Jenis-jenisnya tersebar luas dari daerah tropika basah hingga wilayah sirkumpolar, meskipun sebagian besar anggotanya ditemukan di daerah tropika </item>
@@ -25,6 +28,9 @@
         <item>Bunga Lily selalu diidentikkan dengan kesucian dan kemurnian layaknya kasih sayang seorang ibu kepada anaknya. Bunga ini juga dianggap sebagai lambang keindahan karena Dewi Hera merupakan salah satu dewi tercantik yang ada dalam mitologi Yunani.</item>
         <item>Bunga Mawar adalah ekpresi perasaan cinta, kebahagiaan, syukur, atau bahkan kesedihan dapat dilakukan dengan berbagai cara. Setiap bunga memiliki keunikan dan makna tersendiri, tapi bunga mawar adalah satu cara yang paling indah untuk mengungkapkan perasaan.</item>
         <item>Tulip adalah bunga yang melambangkan keindahan dan kesempurnaan. Bunga ini berasal dari Turki dan memiliki beragam makna, termasuk cinta dan pengampunan. Simbol Bunga Tulip melambangkan keindahan, kemurnian, dan cinta. Warna-warnanya juga memiliki makna khusus; contohnya, merah melambangkan cinta yang kuat, kuning adalah persahabatan, dan putih mewakili kesucian. Maka dari itu dari segi sifat, bunga tulip dapat melambangkan keindahan, kemurnian, cinta, dan kehidupan yang singkat.</item>
+        <item>Buket Mawar adalah rangkaian bunga mawar segar yang disusun dengan indah, cocok untuk berbagai momen spesial seperti ulang tahun, anniversary, atau sekadar ungkapan kasih sayang. Kombinasi mawar merah dan pink menciptakan nuansa romantis yang tak terlupakan.</item>
+        <item>Buket Lily adalah rangkaian bunga lily yang elegan dan menawan. Bunga lily yang harum dan anggun menjadikan buket ini pilihan sempurna untuk hadiah pernikahan, wisuda, atau ucapan selamat. Kelopak lily yang besar dan berwarna cerah memberikan kesan mewah.</item>
+        <item>Buket Tulip adalah rangkaian bunga tulip warna-warni yang segar dan ceria. Tulip melambangkan cinta sempurna dan kebahagiaan, menjadikan buket ini hadiah ideal untuk orang tersayang. Tampilannya yang modern dan minimalis cocok untuk segala kesempatan.</item>
     </string-array>
     <integer-array name="data_photo">
         <item>@drawable/anggrek</item>
@@ -37,6 +43,9 @@
         <item>@drawable/lily</item>
         <item>@drawable/mawar</item>
         <item>@drawable/tulip</item>
+        <item>@drawable/buket_mawar</item>
+        <item>@drawable/buket_lily</item>
+        <item>@drawable/buket_tulip</item>
     </integer-array>
 
     <string-array name="data_latin">
@@ -50,6 +59,9 @@
         <item>Bunga Lily nama latin: Lilium longiflorum Thunb</item>
         <item>Bunga Mawar nama latin: Rosa</item>
         <item>Bunga Tulip nama latin: Tulipa</item>
+        <item>Buket Mawar: Rangkaian Rosa sp.</item>
+        <item>Buket Lily: Rangkaian Lilium sp.</item>
+        <item>Buket Tulip: Rangkaian Tulipa sp.</item>
     </string-array>
 
     <string-array name="data_add">
@@ -62,6 +74,26 @@
         <item> Bunga Lavender adalah tanaman herba yang terkenal dengan bunga-bunga keunguannya yang indah dan aroma yang menenangkan. Lavender adalah tanaman yang serbaguna dengan keindahan estetika dan manfaat kesehatan yang berlimpah. </item>
         <item> Bunga lily adalah bunga berumbi yang terkenal dengan kecantikan dan aroma mereka yang khas. Bunga lily adalah pilihan yang indah untuk penghiasan bunga dalam berbagai kesempatan. Dengan kecantikan dan aroma khasnya, lily dapat memberikan sentuhan elegan dan berkelas ke setiap aransemen floral.</item>
         <item> Bunga Mawar adalah salah satu bunga yang paling ikonik dan paling populer di dunia. Mawar adalah simbol keindahan dan keanggunan yang telah memikat hati orang-orang selama berabad-abad. Dengan keindahan, aromanya yang harum, dan makna simbolisnya yang mendalam.</item>
-        <item >Bunga Tulip adalah bunga berumbi yang indah dan populer yang berasal dari Turki dan Asia Tengah, tetapi sekarang telah tersebar luas di seluruh dunia. Tulip adalah salah satu bunga yang paling indah dan paling dicintai di dunia. Dengan kecantikan dan warna-warninya yang mencolok, tulip dapat memberikan sentuhan keindahan dan keceriaan ke dalam taman, rumah, atau acara khusus apa pun.</item>
+        <item>Bunga Tulip adalah bunga berumbi yang indah dan populer yang berasal dari Turki dan Asia Tengah, tetapi sekarang telah tersebar luas di seluruh dunia. Tulip adalah salah satu bunga yang paling indah dan paling dicintai di dunia. Dengan kecantikan dan warna-warninya yang mencolok, tulip dapat memberikan sentuhan keindahan dan keceriaan ke dalam taman, rumah, atau acara khusus apa pun.</item>
+        <item>Buket Mawar premium ini terdiri dari mawar segar pilihan yang dirangkai oleh florist profesional. Setiap tangkai dipilih dengan cermat untuk memastikan kesegaran dan keindahan optimal. Dilengkapi dengan wrapping paper berkualitas tinggi dan pita satin eksklusif.</item>
+        <item>Buket Lily eksklusif ini menggabungkan keanggunan lily oriental dengan sentuhan baby breath dan dedaunan hijau segar. Aroma lily yang harum dan lembut menjadikan buket ini pengalaman sensorik yang istimewa. Cocok untuk momen-momen bermakna.</item>
+        <item>Buket Tulip colorful ini menghadirkan keindahan musim semi sepanjang tahun. Dengan paduan warna tulip yang harmonis, buket ini memancarkan keceriaan dan optimisme. Setiap tangkai tulip dipilih pada tingkat mekar sempurna untuk ketahanan maksimal.</item>
+    </string-array>
+
+    <string-array name="data_category">
+        <item>flower</item>
+        <item>flower</item>
+        <item>flower</item>
+        <item>flower</item>
+        <item>flower</item>
+        <item>flower</item>
+        <item>flower</item>
+        <item>flower</item>
+        <item>flower</item>
+        <item>flower</item>
+        <item>gift</item>
+        <item>gift</item>
+        <item>gift</item>
     </string-array>
 </resources>
+

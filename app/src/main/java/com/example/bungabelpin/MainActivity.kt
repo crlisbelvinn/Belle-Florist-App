@@ -29,11 +29,15 @@ class MainActivity : AppCompatActivity() {
         bottomNav.selectedItemId = R.id.nav_home
         bottomNav.setOnItemSelectedListener { item ->
             when (item.itemId) {
-                R.id.nav_home -> {
-                    finish() // balik ke home
+                R.id.nav_home -> true
+                R.id.nav_favorite -> {
+                    startActivity(Intent(this, FavoriteActivity::class.java))
                     true
                 }
-                R.id.nav_cart -> true
+                R.id.nav_cart -> {
+                    startActivity(Intent(this, CartActivity::class.java))
+                    true
+                }
                 R.id.nav_profile -> true
                 else -> false
             }
@@ -42,12 +46,18 @@ class MainActivity : AppCompatActivity() {
         /// Category Filter
         val catAll = findViewById<CardView>(R.id.cat_all)
         val catFlowers = findViewById<CardView>(R.id.cat_flowers)
-        val catPlants = findViewById<CardView>(R.id.cat_gift)
+        val catGift = findViewById<CardView>(R.id.cat_gift)
 
-        // Fungsi highlight kategori aktif
+        // Default: All is active
+        val defaultBgColor = mapOf(
+            catAll to "#FADAD4",
+            catFlowers to "#A8B490",
+            catGift to "#FADAD4"
+        )
+
         fun setActiveCategory(active: CardView) {
-            listOf(catAll, catFlowers, catPlants).forEach {
-                it.setCardBackgroundColor(resources.getColor(android.R.color.transparent, null))
+            listOf(catAll, catFlowers, catGift).forEach {
+                it.setCardBackgroundColor(android.graphics.Color.parseColor(defaultBgColor[it]))
             }
             active.setCardBackgroundColor(android.graphics.Color.parseColor("#7B8C5A"))
         }
@@ -58,24 +68,11 @@ class MainActivity : AppCompatActivity() {
         }
         catFlowers.setOnClickListener {
             setActiveCategory(catFlowers)
-            // filter bunga: Rose, Tulip, Sunflower, dll
-            updateList(fullList.filter {
-                it.name.contains("Rose", ignoreCase = true) ||
-                        it.name.contains("Tulip", ignoreCase = true) ||
-                        it.name.contains("Sunflower", ignoreCase = true) ||
-                        it.name.contains("Lily", ignoreCase = true) ||
-                        it.name.contains("Bunga", ignoreCase = true)
-            })
+            updateList(fullList.filter { it.category == "flower" })
         }
-        catPlants.setOnClickListener {
-            setActiveCategory(catPlants)
-            // filter tanaman
-            updateList(fullList.filter {
-                it.name.contains("Plant", ignoreCase = true) ||
-                        it.name.contains("Tanaman", ignoreCase = true) ||
-                        it.name.contains("Kaktus", ignoreCase = true) ||
-                        it.name.contains("Pakis", ignoreCase = true)
-            })
+        catGift.setOnClickListener {
+            setActiveCategory(catGift)
+            updateList(fullList.filter { it.category == "gift" })
         }
     }
 
@@ -85,11 +82,20 @@ class MainActivity : AppCompatActivity() {
         val dataPhoto = resources.obtainTypedArray(R.array.data_photo)
         val dataLatin = resources.getStringArray(R.array.data_latin)
         val dataAdd = resources.getStringArray(R.array.data_add)
+        val dataCategory = resources.getStringArray(R.array.data_category)
         val listFlower = ArrayList<Flower>()
         for (i in dataName.indices) {
-            val flower = Flower(dataName[i], dataDescription[i], dataPhoto.getResourceId(i, -1), dataLatin[i], dataAdd[i])
+            val flower = Flower(
+                dataName[i],
+                dataDescription[i],
+                dataPhoto.getResourceId(i, -1),
+                dataLatin[i],
+                dataAdd[i],
+                dataCategory[i]
+            )
             listFlower.add(flower)
         }
+        dataPhoto.recycle()
         return listFlower
     }
 
